@@ -1,4 +1,4 @@
-const vercelToken = "ISI_TOKEN_VERCEL_KAMU";
+const vercelToken = "zMNH73hRrGogsaA3PffzFUPw";
 
 
 const deployBtn = document.getElementById("deployBtn");
@@ -32,7 +32,7 @@ const html = await fileEl.files[0].text();
 
 const payload = {
 name: siteName,
-files: [{ file: "index.html", data: html }]
+files: [{ file: "Index.html", data: html }]
 };
 
 
