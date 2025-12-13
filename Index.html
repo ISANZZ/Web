@@ -1,41 +1,61 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Situs pribadi atau portofolio">
-    <title>Sanzzx - Personal Website</title>
-    <link rel="stylesheet" href="styles.css">
-    <script defer src="script.js"></script>
+<meta charset="UTF-8" />
+<title>#Sanzz Deployment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="logo">
-            <h1>Sanzzx</h1>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <section class="hero">
-        <div class="hero-text">
-            <h2>Welcome to My Website</h2>
-            <p>Building something awesome with passion and creativity.</p>
-        </div>
-    </section>
 
-    <section class="about">
-        <h2>About Me</h2>
-        <p>Hi, I am Sanzzx. A web developer with a passion for creating beautiful and functional websites. Welcome to my personal space on the web!</p>
-    </section>
+<div id="particles"></div>
 
-    <footer>
-        <p>&copy; 2025 Sanzzx. All rights reserved.</p>
-    </footer>
+
+<div class="card" id="deployBox">
+<h2>🚀 Website Generator</h2>
+
+
+<div class="input-group">
+<input type="text" id="siteName" placeholder="Website Name #No spaces allowed" />
+<i class="fas fa-globe"></i>
+</div>
+
+
+<div class="input-group">
+<input type="file" id="htmlFile" accept=".html" />
+<i class="fas fa-file-code"></i>
+</div>
+
+
+<button id="deployBtn">• Deploy Now</button>
+
+
+<div id="result" class="muted"></div>
+
+
+<div class="footer">
+<a href="https://t.me/makludev" target="_blank">👤 Contacts</a>
+<a href="https://t.me/testisanzznotdev" target="_blank">📢 Channel - Information</a>
+<div class="created-by">© 2025 Sanzz prompt engineer. All rights reserved.</div>
+</div>
+</div>
+
+
+<div id="toast" class="toast"></div>
+
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/jnicol/particleground/jquery.particleground.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
